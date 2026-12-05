@@ -2,14 +2,16 @@
   "name": "社會＆自然自主刷題系統",
   "short_name": "自主刷題挑戰",
   "start_url": "/quiz-app/",
+  "scope": "/quiz-app/",
   "display": "standalone",
   "background_color": "#f0f7ff",
   "theme_color": "#1a759f",
   "icons": [
     {
-      "src": "/quiz-app/icon.png?v=3",
+      "src": "/quiz-app/icon.png?v=8",
       "sizes": "512x512",
-      "purpose": "any maskable"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
