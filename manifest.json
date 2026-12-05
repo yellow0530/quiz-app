@@ -1,6 +1,6 @@
 {
-  "name": "社會＆自然自主刷題系統",
-  "short_name": "自主刷題挑戰",
+  "name": "刷題題庫 | 社會、自然",
+  "short_name": "刷題題庫",
   "start_url": "/quiz-app/",
   "scope": "/quiz-app/",
   "display": "standalone",
